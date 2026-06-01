@@ -135,8 +135,19 @@ access web to get one uuid: https://www.uuidgenerator.net/version4
 
 
 
+# Port forward
 
 
+```
+	local: {
+		tcp_forward: [
+		  {
+			listen: "127.0.0.1:8000",
+			remote: "127.0.0.1:8000"
+		  }
+		]
+	},
+```
 
 
 
