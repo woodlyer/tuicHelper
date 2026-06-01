@@ -149,6 +149,12 @@ access web to get one uuid: https://www.uuidgenerator.net/version4
 	},
 ```
 
+config.json need add acl to allow port forward to localhost.  
+see: https://github.com/Itsusinn/tuic/blob/main/tuic-server/tests/config/json5_with_acl_rules.json5
+```
+ acl: "allow localhost",
+```
+
 
 
 
