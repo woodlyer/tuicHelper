@@ -53,36 +53,13 @@ rootCA.key   #ca key
 ./tuic-server -c config.json
 ```
 
-4.edit the config.json.client  
-Iif you want to use domain ,keep the ip blank. 
-```
-{
-    "relay": {
-        "server": "abc.com",
-        "port": 16000,
-        "token": "chika",
-        "ip": "10.0.0.1",
-        "congestion_controller": "bbr",
-        "alpn": ["h3"],
-        "reduce_rtt": true,
-        "max_udp_relay_packet_size": 1146,
-        "certificates": ["cert/rootCA.crt"]
-    },
-    "local": {
-        "port": 1080
-    },
-    "log_level": "info"
-}
-```
-
-
-5.run tuic-client
+4.run tuic-client
 ```
 # linux
-.\tuic-client -c config_client.json  
+.\tuic-client -c config.json  
 
 # windows
-.\tuic-client.exe  -c config_client.json  
+.\tuic-client.exe  -c config.json  
 ```
 
 
@@ -96,11 +73,12 @@ UUID v4：
      timestamp            random
 
 format：xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx
-         8      4     4     4       12
+           8      4     4     4       12
 ```
 how to generate uuid?
 	 
 ```
+# linux
 uuidgen
 ```
 access web to get one uuid: https://www.uuidgenerator.net/version4
