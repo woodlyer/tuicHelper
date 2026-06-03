@@ -8,7 +8,7 @@ the best is: https://github.com/Itsusinn/tuic
 ```
 wget https://github.com/Itsusinn/tuic/releases/download/v1.8.4/tuic-server-x86_64-linux-musl
 wget https://github.com/Itsusinn/tuic/releases/download/v1.8.4/tuic-client-x86_64-linux-musl
-wget https://github.com/Itsusinn/tuic/releases/download/v1.8.4/tuic-server-i686-windows.exe
+wget https://github.com/Itsusinn/tuic/releases/download/v1.8.4/tuic-client-i686-windows.exe
 
 ```
 
